@@ -1,45 +1,10 @@
 {
-  "updatedAt": "2026-11-28T06:27:56.453Z",
+  "updatedAt": "2026-11-29T05:48:19.099Z",
   "users": {
     "shuo1104": {
       "username": "shuo1104",
       "totalContributions": 170,
       "contributions": [
-        {
-          "date": "2025-11-23",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-24",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "level": 0
-        },
         {
           "date": "2025-11-30",
           "count": 0,
@@ -1857,6 +1822,11 @@
         },
         {
           "date": "2026-11-28",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-11-29",
           "count": 0,
           "level": 0
         }
